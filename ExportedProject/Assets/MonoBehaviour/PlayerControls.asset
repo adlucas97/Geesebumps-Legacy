@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 330670497, guid: a7c8ed169960a6d09f38393641221f85, type: 3}
+  m_Name: PlayerControls
+  m_EditorClassIdentifier:
+  m_ActionMaps:
+  - m_Name: Player Control
+    m_Id: ef0603a9-a9cc-4834-a690-1b90767bb6c7
+    m_Asset: {fileID: 11400000}
+    m_Actions:
+    - m_Name: Jump
+      m_Type: 1
+      m_ExpectedControlType: Button
+      m_Id: a0138833-cadc-4c81-afdf-b206d6292224
+      m_Processors:
+      m_Interactions: Press(pressPoint=0.5)
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Bindings:
+    - m_Name:
+      m_Id: 420b2895-e63e-4e4a-b9bb-796a4735ad11
+      m_Path: '<Keyboard>/space'
+      m_Interactions:
+      m_Processors:
+      m_Groups: Keyboard;UI
+      m_Action: Jump
+      m_Flags: 0
+  m_ControlSchemes:
+  - m_Name: Mobile
+    m_BindingGroup: Mobile
+    m_DeviceRequirements:
+    - m_ControlPath: '<Touchscreen>'
+      m_Flags: 0
+  - m_Name: Keyboard
+    m_BindingGroup: Keyboard
+    m_DeviceRequirements:
+    - m_ControlPath: '<Keyboard>'
+      m_Flags: 0
+  - m_Name: UI
+    m_BindingGroup: UI
+    m_DeviceRequirements:
+    - m_ControlPath: '<AndroidGamepad>'
+      m_Flags: 0

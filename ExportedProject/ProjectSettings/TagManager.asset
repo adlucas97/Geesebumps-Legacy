@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - SpawnPoint
+  - Enemy Destroyer
+  - Enemy
+  - Light
+  - Floor Destroyer
+  - Patrol Point
+  - Platform
+  - Ammo
+  - Floor
+  - parallaxCollider
+  - MusicVolumeSlider
+  - ConfigCanvas
+  - GeneralMenu
+  - Music Audio Source
+  - Audio Components
+  - JumpButton
+  - AttackButton
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Player
+  - Water
+  - UI
+  - 
+  - Floor
+  - Enemy
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Light
+    uniqueID: 3377876861
+    locked: 0
